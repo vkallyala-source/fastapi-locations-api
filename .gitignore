@@ -1,0 +1,12 @@
+venv/
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+.idea/
+.vscode/
+.pytest_cache/
+.dockerignore
+docker-compose.override.yml

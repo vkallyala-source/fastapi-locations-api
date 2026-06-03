@@ -1,0 +1,8 @@
+fastapi==0.118.0
+uvicorn==0.24.0
+sqlalchemy==2.0.22
+pydantic==2.13.4
+pydantic-settings==2.0.1
+geopy==2.4.1
+httpx==0.28.1
+pytest==8.4.2
